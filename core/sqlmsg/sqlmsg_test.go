@@ -4,7 +4,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/ianflanagan1/go-ports/sqlmsg"
+	"github.com/ianflanagan1/go-ianf-strict-ports/core/sqlmsg"
 )
 
 // describe reads a Value the way a caller does, with an exhaustive switch.
