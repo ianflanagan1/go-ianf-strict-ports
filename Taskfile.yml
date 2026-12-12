@@ -16,11 +16,12 @@ tasks:
       - if command -v devbox >/dev/null && command -v direnv >/dev/null; then direnv allow; fi
 
   check:
-    desc: Verify the project against go-ianf-strict-baseline, then lint and test it
+    desc: Verify the project against go-ianf-strict-baseline, lint and test it, then lint its COUPLED tags
     cmds:
       - go tool go-ianf-strict-baseline verify
       - task: lint
       - task: test
+      - coupled
 
   lint:
     desc: Lint, and check formatting

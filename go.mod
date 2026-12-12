@@ -5,7 +5,7 @@ go 1.27
 tool github.com/ianflanagan1/go-ianf-strict-baseline/cmd/go-ianf-strict-baseline
 
 require (
-	github.com/ianflanagan1/go-ianf-strict-baseline v0.4.0 // indirect
+	github.com/ianflanagan1/go-ianf-strict-baseline v0.6.0 // indirect
 	golang.org/x/mod v0.42.0 // indirect
 	golang.org/x/sync v0.24.0 // indirect
 	golang.org/x/sys v0.49.0 // indirect
